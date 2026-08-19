@@ -1,8 +1,35 @@
 <h1>Login user: {{ request.user.username  }}</h1>
 
 <h1> this is detail information of task {{ todo.title }} </h1>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>ID:</label>
+    <input type="text" name="id" value="{{ todo.id }}" readonly>
+    <br><br>
+
+    <label>Title:</label>
+    <input type="text" name="title" value="{{ todo.title }}">
+    <br><br>
+
+    <label>Description:</label>
+    <textarea name="description">{{ todo.description }}</textarea>
+    <br><br>
+
+    <label>Owner:</label>
+    <input type="text" value="{{ todo.user }}" readonly>
+    <br><br>
+
+    <label>Created At:</label>
+    <input type="text" value="{{ todo.created_at }}" readonly>
+    <br><br>
+
+    <button type="submit">Update Task</button>
+</form>
+<!-- 
 <h3> ID: {{ todo.id }}</h3>
 <h3> Title: {{ todo.title }}</h3>
 <h3> Description: {{ todo.description }}</h3>
 <h3> Owner: {{ todo.user }}</h3>
-<h3> created_at: {{ todo.created_at }}</h3>
+<h3> created_at: {{ todo.created_at }}</h3> -->

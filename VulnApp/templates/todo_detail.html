@@ -2,7 +2,7 @@
 
 <h1> this is detail information of task {{ todo.title }} </h1>
 
-<form method="POST">
+<form action="/todo-detail/{{ todo.id }}/" method="POST">
     {% csrf_token %}
 
     <label>ID:</label>
